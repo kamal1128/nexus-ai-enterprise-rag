@@ -68,3 +68,7 @@ glassflow-rius>=1.0,<2.0
 # Tracks application execution, traces AI workflows,
 # monitors LLM interactions, and helps debug errors
 # across the RAG pipeline.
+
+
+langchain-ollama
+ollama
