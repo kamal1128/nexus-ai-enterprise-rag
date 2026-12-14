@@ -1,0 +1,70 @@
+
+# ==========================================
+# NEXUS AI - Enterprise Knowledge Intelligence Platform
+# ==========================================
+
+# Backend & API
+fastapi==0.115.12
+# Builds REST APIs for document uploads, RAG queries,
+# conversation management, and approval workflows.
+
+uvicorn[standard]==0.34.2
+# Runs the FastAPI application as an ASGI server
+# and handles incoming HTTP requests.
+
+# Frontend & Templates
+jinja2==3.1.6
+# Renders dynamic HTML templates for the web interface,
+# including the document management and chat pages.
+
+# Configuration & Data Validation
+pydantic-settings==2.8.1
+# Loads and manages application settings from environment
+# variables and validates configuration values.
+
+# AWS Integration
+boto3==1.37.38
+# AWS SDK for Python. Connects the application to
+# Amazon Bedrock for LLM and embedding services,
+# and Amazon S3 for document storage.
+
+# Database
+psycopg[binary,pool]==3.2.6
+# Connects Python to PostgreSQL for persistent storage,
+# conversation history, audit logs, and database pooling.
+
+# Document Processing
+pypdf==5.4.0
+# Extracts text and metadata from uploaded PDF documents
+# during the document ingestion pipeline.
+
+python-docx==1.1.2
+# Reads and processes Microsoft Word (.docx) documents
+# for enterprise knowledge ingestion.
+
+# HTTP Client
+httpx==0.28.1
+# Makes asynchronous and synchronous HTTP requests
+# to external APIs and services.
+
+# AI Workflow Orchestration
+langgraph>=0.2,<2
+# Orchestrates multi-step RAG workflows, conditional routing,
+# persistent state, conversation memory, and human-in-the-loop
+# approval processes.
+
+# Vector Database
+pinecone>=5,<9
+# Stores and indexes document embeddings for semantic search
+# and retrieves relevant document chunks during RAG queries.
+
+# Environment Variables
+python-dotenv==1.0.1
+# Loads API keys, database credentials, and environment
+# configurations from the .env file.
+
+# Observability & Tracing
+glassflow-rius>=1.0,<2.0
+# Tracks application execution, traces AI workflows,
+# monitors LLM interactions, and helps debug errors
+# across the RAG pipeline.
