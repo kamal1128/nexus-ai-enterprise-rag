@@ -2,6 +2,10 @@
 
 # NEXUS AI
 
+## 🚀 Live Demo
+
+[Try NEXUS AI](http://3.26.64.116:8000/)
+
 ### Enterprise Knowledge Assistant with RAG, LangGraph, AWS Bedrock, and Automated AWS Deployment
 
 **Document intelligence · Conversational memory · Guardrails · Human review · Observability · CI/CD**
